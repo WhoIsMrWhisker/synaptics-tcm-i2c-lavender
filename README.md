@@ -47,4 +47,4 @@ make KDIR=/path/to/kernel-build ARCH=arm64 LLVM=1 LOCALVERSION=""
 
 ## License
 
-GPL-2.0
+GPL-3.0
