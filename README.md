@@ -1,4 +1,4 @@
-# synaptics-tcm-i2c-lavender
+# synaptics-tcm-i2c-sdm660
 
 Out-of-tree Linux kernel driver for **Synaptics TCM (TouchComm) I2C** touchscreens.
 
